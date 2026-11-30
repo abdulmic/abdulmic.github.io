@@ -1,3 +1,4 @@
 facebook.com, 1718824281850480, DIRECT, c3e20eee3f780d68
 facebook.com, 1036336709429222, DIRECT, c3e20eee3f780d68
 facebook.com, 4543258752630036, DIRECT, c3e20eee3f780d68
+vungle.com, 6b0dcf7c824b51cafc150e49, DIRECT, c107d686becd2d77
